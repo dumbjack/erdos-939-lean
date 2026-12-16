@@ -1,0 +1,17 @@
+import Ev4OT2
+import Ev4C35_77_0
+import Ev4C35_77_1
+namespace JSP000780.Finite
+set_option maxRecDepth 200000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 5000000
+
+private theorem ev4p_35_77_raw : sumPairsOK ev4cv1 ev4O35.values ev4O77.values := by
+  refine sumPairsOK_of_chunks (by decide) ev4bucket77 rfl [ev4cr_35_77_0, ev4cr_35_77_1] (by decide) ?_
+  intro ch hch
+  simp only [List.mem_cons, List.not_mem_nil, or_false] at hch
+  rcases hch with rfl | rfl
+  · exact ev4ch_35_77_0
+  · exact ev4ch_35_77_1
+theorem ev4p_35_77 : sumPairsOK ev4cv1 ev4O35.values ev4O77.values := ev4p_35_77_raw
+end JSP000780.Finite

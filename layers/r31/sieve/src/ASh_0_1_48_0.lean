@@ -1,0 +1,20 @@
+import A2_0_1_0
+import AF_0_1_48
+import AR_0_1_48
+import OSq81
+import OSq9
+namespace JSP000780.Finite
+set_option autoImplicit false
+set_option maxRecDepth 200000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 5000000
+
+theorem hASh_0_1_48_9_0 : shiftsInBandOK 2000003 524287 aEm_0_1_48 aEm2_0_1_48 aEmR_0_1_48 true true 0 36028797018963968 (shiftsFor 9 48 1) ((oSq9.values.drop 0).take 2000) = true := by decide
+theorem hASh_0_1_48_9_1 : shiftsInBandOK 2000003 524287 aEm_0_1_48 aEm2_0_1_48 aEmR_0_1_48 true true 0 36028797018963968 (shiftsFor 9 48 1) ((oSq9.values.drop 2000).take 2000) = true := by decide
+theorem hASh_0_1_48_9_2 : shiftsInBandOK 2000003 524287 aEm_0_1_48 aEm2_0_1_48 aEmR_0_1_48 true true 0 36028797018963968 (shiftsFor 9 48 1) ((oSq9.values.drop 4000).take 2000) = true := by decide
+theorem hASh_0_1_48_9_3 : shiftsInBandOK 2000003 524287 aEm_0_1_48 aEm2_0_1_48 aEmR_0_1_48 true true 0 36028797018963968 (shiftsFor 9 48 1) ((oSq9.values.drop 6000).take 2000) = true := by decide
+theorem hASh_0_1_48_81_0 : shiftsInBandOK 2000003 524287 aEm_0_1_48 aEm2_0_1_48 aEmR_0_1_48 true true 0 36028797018963968 (shiftsFor 81 48 1) ((oSq81.values.drop 0).take 2000) = true := by decide
+theorem hASh_0_1_48_81_1 : shiftsInBandOK 2000003 524287 aEm_0_1_48 aEm2_0_1_48 aEmR_0_1_48 true true 0 36028797018963968 (shiftsFor 81 48 1) ((oSq81.values.drop 2000).take 2000) = true := by decide
+theorem hASh_0_1_48_81_2 : shiftsInBandOK 2000003 524287 aEm_0_1_48 aEm2_0_1_48 aEmR_0_1_48 true true 0 36028797018963968 (shiftsFor 81 48 1) ((oSq81.values.drop 4000).take 2000) = true := by decide
+theorem hASh_0_1_48_81_3 : shiftsInBandOK 2000003 524287 aEm_0_1_48 aEm2_0_1_48 aEmR_0_1_48 true true 0 36028797018963968 (shiftsFor 81 48 1) ((oSq81.values.drop 6000).take 2000) = true := by decide
+end JSP000780.Finite

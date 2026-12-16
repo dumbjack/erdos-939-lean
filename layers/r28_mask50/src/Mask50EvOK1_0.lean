@@ -1,0 +1,8 @@
+import Mask50Ev1
+namespace JSP000780.Finite
+set_option maxRecDepth 200000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 5000000
+
+theorem m50evok1_0 : evenMaskOK 800119 65521 m50em1 m50em2_1 ((m50E1.values.drop 0).take 2500) = true := by decide
+end JSP000780.Finite

@@ -1,0 +1,13 @@
+import A2_2_2_0
+import AF_2_2_0
+import ONsO0_1
+namespace JSP000780.Finite
+set_option autoImplicit false
+set_option maxRecDepth 200000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 5000000
+
+theorem hASh_2_2_0_195_1 : shiftsInBandOK 2000003 524287 aEm_2_2_0 aEm2_2_2_0 0 true false 4611686018427387904 29513256230285166968 (shiftsFor 195 0 2) ((oNs195.values.drop 2000).take 2000) = true := by decide
+theorem hASh_2_2_0_195_2 : shiftsInBandOK 2000003 524287 aEm_2_2_0 aEm2_2_2_0 0 true false 4611686018427387904 29513256230285166968 (shiftsFor 195 0 2) ((oNs195.values.drop 4000).take 2000) = true := by decide
+theorem hASh_2_2_0_225_0 : shiftsInBandOK 2000003 524287 aEm_2_2_0 aEm2_2_2_0 0 true false 4611686018427387904 29513256230285166968 (shiftsFor 225 0 2) oNs225.values = true := by decide
+end JSP000780.Finite

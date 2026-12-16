@@ -1,0 +1,12 @@
+import A2_1_0_0
+import AF_1_0_16
+import AR_1_0_16
+import OSq1
+namespace JSP000780.Finite
+set_option autoImplicit false
+set_option maxRecDepth 200000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 5000000
+
+theorem hASh_1_0_16_1_1 : shiftsInBandOK 2000003 524287 aEm_1_0_16 aEm2_1_0_16 aEmR_1_0_16 true true 36028797018963968 4611686018427387904 (shiftsFor 1 16 0) ((oSq1.values.drop 2000).take 2000) = true := by decide
+end JSP000780.Finite

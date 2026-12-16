@@ -1,0 +1,21 @@
+import A2_0_2_1
+import AF_0_2_144
+import AR_0_2_144
+import ONsO2_0
+import ONsO2_1
+import ONsO2_2
+namespace JSP000780.Finite
+set_option autoImplicit false
+set_option maxRecDepth 200000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 5000000
+
+theorem hASh_0_2_144_27_1 : shiftsInBandOK 2000003 524287 aEm_0_2_144 aEm2_0_2_144 aEmR_0_2_144 true true 0 36028797018963968 (shiftsFor 27 144 2) ((oNs27.values.drop 2000).take 2000) = true := by decide
+theorem hASh_0_2_144_27_2 : shiftsInBandOK 2000003 524287 aEm_0_2_144 aEm2_0_2_144 aEmR_0_2_144 true true 0 36028797018963968 (shiftsFor 27 144 2) ((oNs27.values.drop 4000).take 2000) = true := by decide
+theorem hASh_0_2_144_33_0 : shiftsInBandOK 2000003 524287 aEm_0_2_144 aEm2_0_2_144 aEmR_0_2_144 true true 0 36028797018963968 (shiftsFor 33 144 2) oNs33.values = true := by decide
+theorem hASh_0_2_144_39_0 : shiftsInBandOK 2000003 524287 aEm_0_2_144 aEm2_0_2_144 aEmR_0_2_144 true true 0 36028797018963968 (shiftsFor 39 144 2) oNs39.values = true := by decide
+theorem hASh_0_2_144_51_0 : shiftsInBandOK 2000003 524287 aEm_0_2_144 aEm2_0_2_144 aEmR_0_2_144 true true 0 36028797018963968 (shiftsFor 51 144 2) oNs51.values = true := by decide
+theorem hASh_0_2_144_57_0 : shiftsInBandOK 2000003 524287 aEm_0_2_144 aEm2_0_2_144 aEmR_0_2_144 true true 0 36028797018963968 (shiftsFor 57 144 2) oNs57.values = true := by decide
+theorem hASh_0_2_144_63_0 : shiftsInBandOK 2000003 524287 aEm_0_2_144 aEm2_0_2_144 aEmR_0_2_144 true true 0 36028797018963968 (shiftsFor 63 144 2) oNs63.values = true := by decide
+theorem hASh_0_2_144_69_0 : shiftsInBandOK 2000003 524287 aEm_0_2_144 aEm2_0_2_144 aEmR_0_2_144 true true 0 36028797018963968 (shiftsFor 69 144 2) oNs69.values = true := by decide
+end JSP000780.Finite

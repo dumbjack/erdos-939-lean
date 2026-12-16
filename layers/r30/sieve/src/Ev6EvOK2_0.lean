@@ -1,0 +1,8 @@
+import Ev6Ev2
+namespace JSP000780.Finite
+set_option maxRecDepth 200000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 5000000
+
+theorem ev6evok2_0 : evenMaskOK 400009 65521 ev6cm2 ev6cm2_2 ((ev6C2.values.drop 0).take 2500) = true := by decide
+end JSP000780.Finite

@@ -1,0 +1,288 @@
+import ADefs
+import AWrap_1_3
+import BT_1_1_10
+import BT_1_1_11
+import BT_1_1_12
+import BT_1_1_13
+import BT_1_1_14
+import BT_1_1_3
+import BT_1_1_4
+import BT_1_1_5
+import BT_1_1_6
+import BT_1_1_7
+import BT_1_1_8
+import BT_1_1_9
+import BmBP_77
+import BmBP_78
+import BmBP_81
+import BmBP_82
+import BmBP_84
+import BmBP_88
+import BmBP_89
+import BmBP_91
+import BmBP_93
+import BmB_1_1_11
+import BmB_1_1_123
+import BmB_1_1_155
+import BmB_1_1_171
+import BmB_1_1_27
+import BmB_1_1_75
+import BmCP_23
+import CT_1_1_0
+import Mp_F_259
+import Mp_F_263
+import Mp_F_268
+import Mp_F_284
+import Mp_F_289
+import Mp_F_292
+import Mp_F_298
+import Mp_F_310
+import Mp_F_319
+import Mp_F_320
+import Mp_R_242
+import Mp_R_243
+import Mp_R_248
+import Mp_R_250
+import Mp_R_251
+import Mp_R_254
+import Mp_R_256
+import Mp_R_257
+import Mp_R_258
+import Mp_R_260
+import Mp_R_264
+import Mp_R_265
+import Mp_R_269
+import Mp_R_270
+import Mp_R_273
+import Mp_R_277
+import Mp_R_278
+import Mp_R_279
+import Mp_R_280
+import Mp_R_285
+import Mp_R_286
+import Mp_R_288
+import Mp_R_290
+import Mp_R_293
+import Mp_R_300
+import Mp_R_302
+import Mp_R_303
+import Mp_R_305
+import Mp_R_307
+import Mp_R_311
+import Mp_R_314
+import Mp_R_315
+import Mp_R_321
+import Mp_R_323
+import Mp_R_324
+namespace JSP000780.Finite
+set_option autoImplicit false
+set_option maxRecDepth 200000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 5000000
+
+private theorem hP_1_3_11_11 : NoCoprimeDiff (IsABand 1 3 0) bT_1_1_11.values cT_1_1_11.values := noCoprimeDiff_mono (fun _ h => hARev_1_3_0 h) (noCoprimeDiff_of_rev_chunks (by decide) hbB_1_1_11 [rM_1_3_11_11_0,rM_1_3_11_11_1] (fun _ hc => (List.mem_cons.mp hc).elim (fun he => he ▸ hM_1_3_11_11_0) (fun hc => (List.mem_cons.mp hc).elim (fun he => he ▸ hM_1_3_11_11_1) (fun hc => False.elim (List.not_mem_nil hc)))) (by decide))
+private theorem hP_1_3_11_27 : NoCoprimeDiff (IsABand 1 3 16) bT_1_1_11.values cT_1_1_27.values := noCoprimeDiff_mono (fun _ h => hARev_1_3_16 h) (noCoprimeDiff_of_rev_chunks (by decide) hbB_1_1_11 [rM_1_3_11_27_0] (fun ch hc => by simp only [List.mem_cons, List.not_mem_nil, or_false] at hc; subst hc; exact hM_1_3_11_27_0) (by decide))
+private theorem hP_1_3_11_75 : NoCoprimeDiff (IsABand 1 3 64) bT_1_1_11.values cT_1_1_75.values := noCoprimeDiff_mono (fun _ h => hARev_1_3_64 h) (noCoprimeDiff_of_rev_chunks (by decide) hbB_1_1_11 [rM_1_3_11_75_0] (fun ch hc => by simp only [List.mem_cons, List.not_mem_nil, or_false] at hc; subst hc; exact hM_1_3_11_75_0) (by decide))
+private theorem hP_1_3_11_155 : NoCoprimeDiff (IsABand 1 3 144) bT_1_1_11.values cT_1_1_155.values := noCoprimeDiff_mono (fun _ h => hARev_1_3_144 h) (noCoprimeDiff_of_rev_chunks (by decide) hbB_1_1_11 [rM_1_3_11_155_0] (fun ch hc => by simp only [List.mem_cons, List.not_mem_nil, or_false] at hc; subst hc; exact hM_1_3_11_155_0) (by decide))
+private theorem hP_1_3_11_171 : NoCoprimeDiff (IsABand 1 3 160) bT_1_1_11.values cT_1_1_171.values := noCoprimeDiff_mono (fun _ h => hARev_1_3_160 h) (noCoprimeDiff_of_rev_chunks (by decide) hbB_1_1_11 [rM_1_3_11_171_0] (fun ch hc => by simp only [List.mem_cons, List.not_mem_nil, or_false] at hc; subst hc; exact hM_1_3_11_171_0) (by decide))
+private theorem hP_1_3_27_11 : NoCoprimeDiff (IsABand 1 3 224) bT_1_1_27.values cT_1_1_11.values := noCoprimeDiff_mono (fun _ h => hARev_1_3_224 h) (noCoprimeDiff_of_rev_chunks (by decide) hbB_1_1_27 [rM_1_3_27_11_0] (fun ch hc => by simp only [List.mem_cons, List.not_mem_nil, or_false] at hc; subst hc; exact hM_1_3_27_11_0) (by decide))
+private theorem hP_1_3_27_155 : NoCoprimeDiff (IsABand 1 3 128) bT_1_1_27.values cT_1_1_155.values := noCoprimeDiff_mono (fun _ h => hARev_1_3_128 h) (noCoprimeDiff_of_rev_chunks (by decide) hbB_1_1_27 [rM_1_3_27_155_0] (fun ch hc => by simp only [List.mem_cons, List.not_mem_nil, or_false] at hc; subst hc; exact hM_1_3_27_155_0) (by decide))
+private theorem hP_1_3_43_11 : NoCoprimeDiff (IsABand 1 3 208) bT_1_1_43.values cT_1_1_11.values := noCoprimeDiff_mono (fun _ h => hARev_1_3_208 h) (noCoprimeDiff_of_rev_chunks (by decide) hbB_1_1_43 [rM_1_3_43_11_0] (fun ch hc => by simp only [List.mem_cons, List.not_mem_nil, or_false] at hc; subst hc; exact hM_1_3_43_11_0) (by decide))
+private theorem hP_1_3_43_27 : NoCoprimeDiff (IsABand 1 3 224) bT_1_1_43.values cT_1_1_27.values := noCoprimeDiff_mono (fun _ h => hAFwd_1_3_224 h) (noCoprimeDiff_of_fwd_chunks (by decide) hbC_1_1_27 [rM_1_3_43_27_0,rM_1_3_43_27_1] (fun _ hc => (List.mem_cons.mp hc).elim (fun he => he ▸ hM_1_3_43_27_0) (fun hc => (List.mem_cons.mp hc).elim (fun he => he ▸ hM_1_3_43_27_1) (fun hc => False.elim (List.not_mem_nil hc)))) (by decide))
+private theorem hP_1_3_43_75 : NoCoprimeDiff (IsABand 1 3 32) bT_1_1_43.values cT_1_1_75.values := noCoprimeDiff_mono (fun _ h => hARev_1_3_32 h) (noCoprimeDiff_of_rev_chunks (by decide) hbB_1_1_43 [rM_1_3_43_75_0] (fun ch hc => by simp only [List.mem_cons, List.not_mem_nil, or_false] at hc; subst hc; exact hM_1_3_43_75_0) (by decide))
+private theorem hP_1_3_43_155 : NoCoprimeDiff (IsABand 1 3 112) bT_1_1_43.values cT_1_1_155.values := noCoprimeDiff_mono (fun _ h => hARev_1_3_112 h) (noCoprimeDiff_of_rev_chunks (by decide) hbB_1_1_43 [rM_1_3_43_155_0] (fun ch hc => by simp only [List.mem_cons, List.not_mem_nil, or_false] at hc; subst hc; exact hM_1_3_43_155_0) (by decide))
+private theorem hP_1_3_43_171 : NoCoprimeDiff (IsABand 1 3 128) bT_1_1_43.values cT_1_1_171.values := noCoprimeDiff_mono (fun _ h => hARev_1_3_128 h) (noCoprimeDiff_of_rev_chunks (by decide) hbB_1_1_43 [rM_1_3_43_171_0] (fun ch hc => by simp only [List.mem_cons, List.not_mem_nil, or_false] at hc; subst hc; exact hM_1_3_43_171_0) (by decide))
+private theorem hP_1_3_59_11 : NoCoprimeDiff (IsABand 1 3 192) bT_1_1_59.values cT_1_1_11.values := noCoprimeDiff_mono (fun _ h => hARev_1_3_192 h) (noCoprimeDiff_of_rev_chunks (by decide) hbB_1_1_59 [rM_1_3_59_11_0] (fun ch hc => by simp only [List.mem_cons, List.not_mem_nil, or_false] at hc; subst hc; exact hM_1_3_59_11_0) (by decide))
+private theorem hP_1_3_59_27 : NoCoprimeDiff (IsABand 1 3 208) bT_1_1_59.values cT_1_1_27.values := noCoprimeDiff_mono (fun _ h => hAFwd_1_3_208 h) (noCoprimeDiff_of_fwd_chunks (by decide) hbC_1_1_27 [rM_1_3_59_27_0] (fun ch hc => by simp only [List.mem_cons, List.not_mem_nil, or_false] at hc; subst hc; exact hM_1_3_59_27_0) (by decide))
+private theorem hP_1_3_59_75 : NoCoprimeDiff (IsABand 1 3 16) bT_1_1_59.values cT_1_1_75.values := noCoprimeDiff_mono (fun _ h => hARev_1_3_16 h) (noCoprimeDiff_of_rev_chunks (by decide) hbB_1_1_59 [rM_1_3_59_75_0] (fun ch hc => by simp only [List.mem_cons, List.not_mem_nil, or_false] at hc; subst hc; exact hM_1_3_59_75_0) (by decide))
+private theorem hP_1_3_59_155 : NoCoprimeDiff (IsABand 1 3 96) bT_1_1_59.values cT_1_1_155.values := noCoprimeDiff_mono (fun _ h => hARev_1_3_96 h) (noCoprimeDiff_of_rev_chunks (by decide) hbB_1_1_59 [rM_1_3_59_155_0] (fun ch hc => by simp only [List.mem_cons, List.not_mem_nil, or_false] at hc; subst hc; exact hM_1_3_59_155_0) (by decide))
+private theorem hP_1_3_59_171 : NoCoprimeDiff (IsABand 1 3 112) bT_1_1_59.values cT_1_1_171.values := noCoprimeDiff_mono (fun _ h => hARev_1_3_112 h) (noCoprimeDiff_of_rev_chunks (by decide) hbB_1_1_59 [rM_1_3_59_171_0] (fun ch hc => by simp only [List.mem_cons, List.not_mem_nil, or_false] at hc; subst hc; exact hM_1_3_59_171_0) (by decide))
+private theorem hP_1_3_75_11 : NoCoprimeDiff (IsABand 1 3 176) bT_1_1_75.values cT_1_1_11.values := noCoprimeDiff_mono (fun _ h => hARev_1_3_176 h) (noCoprimeDiff_of_rev_chunks (by decide) hbB_1_1_75 [rM_1_3_75_11_0] (fun ch hc => by simp only [List.mem_cons, List.not_mem_nil, or_false] at hc; subst hc; exact hM_1_3_75_11_0) (by decide))
+private theorem hP_1_3_91_11 : NoCoprimeDiff (IsABand 1 3 160) bT_1_1_91.values cT_1_1_11.values := noCoprimeDiff_mono (fun _ h => hAFwd_1_3_160 h) (noCoprimeDiff_of_fwd_chunks (by decide) hbC_1_1_11 [rM_1_3_91_11_0] (fun ch hc => by simp only [List.mem_cons, List.not_mem_nil, or_false] at hc; subst hc; exact hM_1_3_91_11_0) (by decide))
+private theorem hP_1_3_91_27 : NoCoprimeDiff (IsABand 1 3 176) bT_1_1_91.values cT_1_1_27.values := noCoprimeDiff_mono (fun _ h => hAFwd_1_3_176 h) (noCoprimeDiff_of_fwd_chunks (by decide) hbC_1_1_27 [rM_1_3_91_27_0] (fun ch hc => by simp only [List.mem_cons, List.not_mem_nil, or_false] at hc; subst hc; exact hM_1_3_91_27_0) (by decide))
+private theorem hP_1_3_91_75 : NoCoprimeDiff (IsABand 1 3 224) bT_1_1_91.values cT_1_1_75.values := noCoprimeDiff_mono (fun _ h => hARev_1_3_224 h) (noCoprimeDiff_of_rev_chunks (by decide) hbB_1_1_91 [rM_1_3_91_75_0] (fun ch hc => by simp only [List.mem_cons, List.not_mem_nil, or_false] at hc; subst hc; exact hM_1_3_91_75_0) (by decide))
+private theorem hP_1_3_91_155 : NoCoprimeDiff (IsABand 1 3 64) bT_1_1_91.values cT_1_1_155.values := noCoprimeDiff_mono (fun _ h => hARev_1_3_64 h) (noCoprimeDiff_of_rev_chunks (by decide) hbB_1_1_91 [rM_1_3_91_155_0] (fun ch hc => by simp only [List.mem_cons, List.not_mem_nil, or_false] at hc; subst hc; exact hM_1_3_91_155_0) (by decide))
+private theorem hP_1_3_91_171 : NoCoprimeDiff (IsABand 1 3 80) bT_1_1_91.values cT_1_1_171.values := noCoprimeDiff_mono (fun _ h => hARev_1_3_80 h) (noCoprimeDiff_of_rev_chunks (by decide) hbB_1_1_91 [rM_1_3_91_171_0] (fun ch hc => by simp only [List.mem_cons, List.not_mem_nil, or_false] at hc; subst hc; exact hM_1_3_91_171_0) (by decide))
+private theorem hP_1_3_107_11 : NoCoprimeDiff (IsABand 1 3 144) bT_1_1_107.values cT_1_1_11.values := noCoprimeDiff_mono (fun _ h => hAFwd_1_3_144 h) (noCoprimeDiff_of_fwd_chunks (by decide) hbC_1_1_11 [rM_1_3_107_11_0] (fun ch hc => by simp only [List.mem_cons, List.not_mem_nil, or_false] at hc; subst hc; exact hM_1_3_107_11_0) (by decide))
+private theorem hP_1_3_107_27 : NoCoprimeDiff (IsABand 1 3 160) bT_1_1_107.values cT_1_1_27.values := noCoprimeDiff_mono (fun _ h => hAFwd_1_3_160 h) (noCoprimeDiff_of_fwd_chunks (by decide) hbC_1_1_27 [rM_1_3_107_27_0] (fun ch hc => by simp only [List.mem_cons, List.not_mem_nil, or_false] at hc; subst hc; exact hM_1_3_107_27_0) (by decide))
+private theorem hP_1_3_107_75 : NoCoprimeDiff (IsABand 1 3 208) bT_1_1_107.values cT_1_1_75.values := noCoprimeDiff_mono (fun _ h => hARev_1_3_208 h) (noCoprimeDiff_of_rev_chunks (by decide) hbB_1_1_107 [rM_1_3_107_75_0] (fun ch hc => by simp only [List.mem_cons, List.not_mem_nil, or_false] at hc; subst hc; exact hM_1_3_107_75_0) (by decide))
+private theorem hP_1_3_107_155 : NoCoprimeDiff (IsABand 1 3 48) bT_1_1_107.values cT_1_1_155.values := noCoprimeDiff_mono (fun _ h => hARev_1_3_48 h) (noCoprimeDiff_of_rev_chunks (by decide) hbB_1_1_107 [rM_1_3_107_155_0] (fun ch hc => by simp only [List.mem_cons, List.not_mem_nil, or_false] at hc; subst hc; exact hM_1_3_107_155_0) (by decide))
+private theorem hP_1_3_107_171 : NoCoprimeDiff (IsABand 1 3 64) bT_1_1_107.values cT_1_1_171.values := noCoprimeDiff_mono (fun _ h => hARev_1_3_64 h) (noCoprimeDiff_of_rev_chunks (by decide) hbB_1_1_107 [rM_1_3_107_171_0] (fun ch hc => by simp only [List.mem_cons, List.not_mem_nil, or_false] at hc; subst hc; exact hM_1_3_107_171_0) (by decide))
+private theorem hP_1_3_123_11 : NoCoprimeDiff (IsABand 1 3 128) bT_1_1_123.values cT_1_1_11.values := noCoprimeDiff_mono (fun _ h => hARev_1_3_128 h) (noCoprimeDiff_of_rev_chunks (by decide) hbB_1_1_123 [rM_1_3_123_11_0] (fun ch hc => by simp only [List.mem_cons, List.not_mem_nil, or_false] at hc; subst hc; exact hM_1_3_123_11_0) (by decide))
+private theorem hP_1_3_123_155 : NoCoprimeDiff (IsABand 1 3 32) bT_1_1_123.values cT_1_1_155.values := noCoprimeDiff_mono (fun _ h => hARev_1_3_32 h) (noCoprimeDiff_of_rev_chunks (by decide) hbB_1_1_123 [rM_1_3_123_155_0] (fun ch hc => by simp only [List.mem_cons, List.not_mem_nil, or_false] at hc; subst hc; exact hM_1_3_123_155_0) (by decide))
+private theorem hP_1_3_139_11 : NoCoprimeDiff (IsABand 1 3 112) bT_1_1_139.values cT_1_1_11.values := noCoprimeDiff_mono (fun _ h => hARev_1_3_112 h) (noCoprimeDiff_of_rev_chunks (by decide) hbB_1_1_139 [rM_1_3_139_11_0,rM_1_3_139_11_1] (fun _ hc => (List.mem_cons.mp hc).elim (fun he => he ▸ hM_1_3_139_11_0) (fun hc => (List.mem_cons.mp hc).elim (fun he => he ▸ hM_1_3_139_11_1) (fun hc => False.elim (List.not_mem_nil hc)))) (by decide))
+private theorem hP_1_3_139_27 : NoCoprimeDiff (IsABand 1 3 128) bT_1_1_139.values cT_1_1_27.values := noCoprimeDiff_mono (fun _ h => hAFwd_1_3_128 h) (noCoprimeDiff_of_fwd_chunks (by decide) hbC_1_1_27 [rM_1_3_139_27_0] (fun ch hc => by simp only [List.mem_cons, List.not_mem_nil, or_false] at hc; subst hc; exact hM_1_3_139_27_0) (by decide))
+private theorem hP_1_3_139_75 : NoCoprimeDiff (IsABand 1 3 176) bT_1_1_139.values cT_1_1_75.values := noCoprimeDiff_mono (fun _ h => hARev_1_3_176 h) (noCoprimeDiff_of_rev_chunks (by decide) hbB_1_1_139 [rM_1_3_139_75_0] (fun ch hc => by simp only [List.mem_cons, List.not_mem_nil, or_false] at hc; subst hc; exact hM_1_3_139_75_0) (by decide))
+private theorem hP_1_3_139_155 : NoCoprimeDiff (IsABand 1 3 16) bT_1_1_139.values cT_1_1_155.values := noCoprimeDiff_mono (fun _ h => hARev_1_3_16 h) (noCoprimeDiff_of_rev_chunks (by decide) hbB_1_1_139 [rM_1_3_139_155_0] (fun ch hc => by simp only [List.mem_cons, List.not_mem_nil, or_false] at hc; subst hc; exact hM_1_3_139_155_0) (by decide))
+private theorem hP_1_3_139_171 : NoCoprimeDiff (IsABand 1 3 32) bT_1_1_139.values cT_1_1_171.values := noCoprimeDiff_mono (fun _ h => hARev_1_3_32 h) (noCoprimeDiff_of_rev_chunks (by decide) hbB_1_1_139 [rM_1_3_139_171_0] (fun ch hc => by simp only [List.mem_cons, List.not_mem_nil, or_false] at hc; subst hc; exact hM_1_3_139_171_0) (by decide))
+private theorem hP_1_3_155_11 : NoCoprimeDiff (IsABand 1 3 96) bT_1_1_155.values cT_1_1_11.values := noCoprimeDiff_mono (fun _ h => hARev_1_3_96 h) (noCoprimeDiff_of_rev_chunks (by decide) hbB_1_1_155 [rM_1_3_155_11_0] (fun ch hc => by simp only [List.mem_cons, List.not_mem_nil, or_false] at hc; subst hc; exact hM_1_3_155_11_0) (by decide))
+private theorem hP_1_3_155_27 : NoCoprimeDiff (IsABand 1 3 112) bT_1_1_155.values cT_1_1_27.values := noCoprimeDiff_mono (fun _ h => hARev_1_3_112 h) (noCoprimeDiff_of_rev_chunks (by decide) hbB_1_1_155 [rM_1_3_155_27_0,rM_1_3_155_27_1] (fun _ hc => (List.mem_cons.mp hc).elim (fun he => he ▸ hM_1_3_155_27_0) (fun hc => (List.mem_cons.mp hc).elim (fun he => he ▸ hM_1_3_155_27_1) (fun hc => False.elim (List.not_mem_nil hc)))) (by decide))
+private theorem hP_1_3_155_171 : NoCoprimeDiff (IsABand 1 3 16) bT_1_1_155.values cT_1_1_171.values := noCoprimeDiff_mono (fun _ h => hARev_1_3_16 h) (noCoprimeDiff_of_rev_chunks (by decide) hbB_1_1_155 [rM_1_3_155_171_0] (fun ch hc => by simp only [List.mem_cons, List.not_mem_nil, or_false] at hc; subst hc; exact hM_1_3_155_171_0) (by decide))
+private theorem hP_1_3_171_11 : NoCoprimeDiff (IsABand 1 3 80) bT_1_1_171.values cT_1_1_11.values := noCoprimeDiff_mono (fun _ h => hARev_1_3_80 h) (noCoprimeDiff_of_rev_chunks (by decide) hbB_1_1_171 [rM_1_3_171_11_0] (fun ch hc => by simp only [List.mem_cons, List.not_mem_nil, or_false] at hc; subst hc; exact hM_1_3_171_11_0) (by decide))
+private theorem hP_1_3_171_155 : NoCoprimeDiff (IsABand 1 3 224) bT_1_1_171.values cT_1_1_155.values := noCoprimeDiff_mono (fun _ h => hARev_1_3_224 h) (noCoprimeDiff_of_rev_chunks (by decide) hbB_1_1_171 [rM_1_3_171_155_0] (fun ch hc => by simp only [List.mem_cons, List.not_mem_nil, or_false] at hc; subst hc; exact hM_1_3_171_155_0) (by decide))
+private theorem hP_1_3_187_11 : NoCoprimeDiff (IsABand 1 3 64) bT_1_1_187.values cT_1_1_11.values := noCoprimeDiff_mono (fun _ h => hAFwd_1_3_64 h) (noCoprimeDiff_of_fwd_chunks (by decide) hbC_1_1_11 [rM_1_3_187_11_0] (fun ch hc => by simp only [List.mem_cons, List.not_mem_nil, or_false] at hc; subst hc; exact hM_1_3_187_11_0) (by decide))
+private theorem hP_1_3_187_27 : NoCoprimeDiff (IsABand 1 3 80) bT_1_1_187.values cT_1_1_27.values := noCoprimeDiff_mono (fun _ h => hAFwd_1_3_80 h) (noCoprimeDiff_of_fwd_chunks (by decide) hbC_1_1_27 [rM_1_3_187_27_0] (fun ch hc => by simp only [List.mem_cons, List.not_mem_nil, or_false] at hc; subst hc; exact hM_1_3_187_27_0) (by decide))
+private theorem hP_1_3_187_75 : NoCoprimeDiff (IsABand 1 3 128) bT_1_1_187.values cT_1_1_75.values := noCoprimeDiff_mono (fun _ h => hARev_1_3_128 h) (noCoprimeDiff_of_rev_chunks (by decide) hbB_1_1_187 [rM_1_3_187_75_0] (fun ch hc => by simp only [List.mem_cons, List.not_mem_nil, or_false] at hc; subst hc; exact hM_1_3_187_75_0) (by decide))
+private theorem hP_1_3_187_155 : NoCoprimeDiff (IsABand 1 3 208) bT_1_1_187.values cT_1_1_155.values := noCoprimeDiff_mono (fun _ h => hARev_1_3_208 h) (noCoprimeDiff_of_rev_chunks (by decide) hbB_1_1_187 [rM_1_3_187_155_0] (fun ch hc => by simp only [List.mem_cons, List.not_mem_nil, or_false] at hc; subst hc; exact hM_1_3_187_155_0) (by decide))
+private theorem hP_1_3_187_171 : NoCoprimeDiff (IsABand 1 3 224) bT_1_1_187.values cT_1_1_171.values := noCoprimeDiff_mono (fun _ h => hARev_1_3_224 h) (noCoprimeDiff_of_rev_chunks (by decide) hbB_1_1_187 [rM_1_3_187_171_0] (fun ch hc => by simp only [List.mem_cons, List.not_mem_nil, or_false] at hc; subst hc; exact hM_1_3_187_171_0) (by decide))
+private theorem hP_1_3_203_11 : NoCoprimeDiff (IsABand 1 3 48) bT_1_1_203.values cT_1_1_11.values := noCoprimeDiff_mono (fun _ h => hAFwd_1_3_48 h) (noCoprimeDiff_of_fwd_chunks (by decide) hbC_1_1_11 [rM_1_3_203_11_0] (fun ch hc => by simp only [List.mem_cons, List.not_mem_nil, or_false] at hc; subst hc; exact hM_1_3_203_11_0) (by decide))
+private theorem hP_1_3_203_27 : NoCoprimeDiff (IsABand 1 3 64) bT_1_1_203.values cT_1_1_27.values := noCoprimeDiff_mono (fun _ h => hAFwd_1_3_64 h) (noCoprimeDiff_of_fwd_chunks (by decide) hbC_1_1_27 [rM_1_3_203_27_0] (fun ch hc => by simp only [List.mem_cons, List.not_mem_nil, or_false] at hc; subst hc; exact hM_1_3_203_27_0) (by decide))
+private theorem hP_1_3_203_75 : NoCoprimeDiff (IsABand 1 3 112) bT_1_1_203.values cT_1_1_75.values := noCoprimeDiff_mono (fun _ h => hARev_1_3_112 h) (noCoprimeDiff_of_rev_chunks (by decide) hbB_1_1_203 [rM_1_3_203_75_0] (fun ch hc => by simp only [List.mem_cons, List.not_mem_nil, or_false] at hc; subst hc; exact hM_1_3_203_75_0) (by decide))
+private theorem hP_1_3_203_155 : NoCoprimeDiff (IsABand 1 3 192) bT_1_1_203.values cT_1_1_155.values := noCoprimeDiff_mono (fun _ h => hARev_1_3_192 h) (noCoprimeDiff_of_rev_chunks (by decide) hbB_1_1_203 [rM_1_3_203_155_0] (fun ch hc => by simp only [List.mem_cons, List.not_mem_nil, or_false] at hc; subst hc; exact hM_1_3_203_155_0) (by decide))
+private theorem hP_1_3_203_171 : NoCoprimeDiff (IsABand 1 3 208) bT_1_1_203.values cT_1_1_171.values := noCoprimeDiff_mono (fun _ h => hARev_1_3_208 h) (noCoprimeDiff_of_rev_chunks (by decide) hbB_1_1_203 [rM_1_3_203_171_0] (fun ch hc => by simp only [List.mem_cons, List.not_mem_nil, or_false] at hc; subst hc; exact hM_1_3_203_171_0) (by decide))
+private theorem hP_1_3_219_11 : NoCoprimeDiff (IsABand 1 3 32) bT_1_1_219.values cT_1_1_11.values := noCoprimeDiff_mono (fun _ h => hARev_1_3_32 h) (noCoprimeDiff_of_rev_chunks (by decide) hbB_1_1_219 [rM_1_3_219_11_0] (fun ch hc => by simp only [List.mem_cons, List.not_mem_nil, or_false] at hc; subst hc; exact hM_1_3_219_11_0) (by decide))
+private theorem hP_1_3_219_155 : NoCoprimeDiff (IsABand 1 3 176) bT_1_1_219.values cT_1_1_155.values := noCoprimeDiff_mono (fun _ h => hARev_1_3_176 h) (noCoprimeDiff_of_rev_chunks (by decide) hbB_1_1_219 [rM_1_3_219_155_0] (fun ch hc => by simp only [List.mem_cons, List.not_mem_nil, or_false] at hc; subst hc; exact hM_1_3_219_155_0) (by decide))
+private theorem hP_1_3_235_11 : NoCoprimeDiff (IsABand 1 3 16) bT_1_1_235.values cT_1_1_11.values := noCoprimeDiff_mono (fun _ h => hARev_1_3_16 h) (noCoprimeDiff_of_rev_chunks (by decide) hbB_1_1_235 [rM_1_3_235_11_0] (fun ch hc => by simp only [List.mem_cons, List.not_mem_nil, or_false] at hc; subst hc; exact hM_1_3_235_11_0) (by decide))
+private theorem hP_1_3_235_27 : NoCoprimeDiff (IsABand 1 3 32) bT_1_1_235.values cT_1_1_27.values := noCoprimeDiff_mono (fun _ h => hARev_1_3_32 h) (noCoprimeDiff_of_rev_chunks (by decide) hbB_1_1_235 [rM_1_3_235_27_0] (fun ch hc => by simp only [List.mem_cons, List.not_mem_nil, or_false] at hc; subst hc; exact hM_1_3_235_27_0) (by decide))
+private theorem hP_1_3_235_171 : NoCoprimeDiff (IsABand 1 3 176) bT_1_1_235.values cT_1_1_171.values := noCoprimeDiff_mono (fun _ h => hARev_1_3_176 h) (noCoprimeDiff_of_rev_chunks (by decide) hbB_1_1_235 [rM_1_3_235_171_0] (fun ch hc => by simp only [List.mem_cons, List.not_mem_nil, or_false] at hc; subst hc; exact hM_1_3_235_171_0) (by decide))
+def sbB_1_3_11 : Nat → List Nat
+  | 11 => bT_1_1_11.values
+  | 27 => bT_1_1_27.values
+  | 43 => bT_1_1_43.values
+  | 59 => bT_1_1_59.values
+  | 75 => bT_1_1_75.values
+  | 91 => bT_1_1_91.values
+  | 107 => bT_1_1_107.values
+  | 123 => bT_1_1_123.values
+  | 139 => bT_1_1_139.values
+  | 155 => bT_1_1_155.values
+  | 171 => bT_1_1_171.values
+  | 187 => bT_1_1_187.values
+  | 203 => bT_1_1_203.values
+  | 219 => bT_1_1_219.values
+  | 235 => bT_1_1_235.values
+  | _ => []
+def sbC_1_3_11 : Nat → List Nat
+  | 11 => cT_1_1_11.values
+  | 27 => cT_1_1_27.values
+  | 75 => cT_1_1_75.values
+  | 155 => cT_1_1_155.values
+  | 171 => cT_1_1_171.values
+  | _ => []
+theorem hSB_1_3_11 {a b c : Nat} (ha0 : 0 < a) (he : a + b = c) (hg : a.gcd b = 1) (ha16 : a % 16 = 0) (hb16 : b % 16 = 11) (hc16 : c % 16 = 11) (hA : IsABand 1 3 (a % 240) a) (hb : b ∈ sbB_1_3_11 (b % 240)) (hc : c ∈ sbC_1_3_11 (c % 240)) : False := by
+  refine mod240_no_coprime_sum (P := IsABand 1 3) (B := sbB_1_3_11) (C := sbC_1_3_11) ?_ ha0 he hg ha16 (by omega) (by omega) hA hb hc
+  intro rb rc _ _ _ _ _ hn3 hn5
+  unfold sbB_1_3_11
+  split
+  · unfold sbC_1_3_11
+    split
+    · exact hP_1_3_11_11
+    · exact hP_1_3_11_27
+    · exact hP_1_3_11_75
+    · exact hP_1_3_11_155
+    · exact hP_1_3_11_171
+    · exact noCoprimeDiff_empty_right
+  · unfold sbC_1_3_11
+    split
+    · exact hP_1_3_27_11
+    · exact absurd ⟨rfl, rfl⟩ hn3
+    · exact absurd ⟨rfl, rfl⟩ hn3
+    · exact hP_1_3_27_155
+    · exact absurd ⟨rfl, rfl⟩ hn3
+    · exact noCoprimeDiff_empty_right
+  · unfold sbC_1_3_11
+    split
+    · exact hP_1_3_43_11
+    · exact hP_1_3_43_27
+    · exact hP_1_3_43_75
+    · exact hP_1_3_43_155
+    · exact hP_1_3_43_171
+    · exact noCoprimeDiff_empty_right
+  · unfold sbC_1_3_11
+    split
+    · exact hP_1_3_59_11
+    · exact hP_1_3_59_27
+    · exact hP_1_3_59_75
+    · exact hP_1_3_59_155
+    · exact hP_1_3_59_171
+    · exact noCoprimeDiff_empty_right
+  · unfold sbC_1_3_11
+    split
+    · exact hP_1_3_75_11
+    · exact absurd ⟨rfl, rfl⟩ hn3
+    · exact absurd ⟨rfl, rfl⟩ hn3
+    · exact absurd ⟨rfl, rfl⟩ hn5
+    · exact absurd ⟨rfl, rfl⟩ hn3
+    · exact noCoprimeDiff_empty_right
+  · unfold sbC_1_3_11
+    split
+    · exact hP_1_3_91_11
+    · exact hP_1_3_91_27
+    · exact hP_1_3_91_75
+    · exact hP_1_3_91_155
+    · exact hP_1_3_91_171
+    · exact noCoprimeDiff_empty_right
+  · unfold sbC_1_3_11
+    split
+    · exact hP_1_3_107_11
+    · exact hP_1_3_107_27
+    · exact hP_1_3_107_75
+    · exact hP_1_3_107_155
+    · exact hP_1_3_107_171
+    · exact noCoprimeDiff_empty_right
+  · unfold sbC_1_3_11
+    split
+    · exact hP_1_3_123_11
+    · exact absurd ⟨rfl, rfl⟩ hn3
+    · exact absurd ⟨rfl, rfl⟩ hn3
+    · exact hP_1_3_123_155
+    · exact absurd ⟨rfl, rfl⟩ hn3
+    · exact noCoprimeDiff_empty_right
+  · unfold sbC_1_3_11
+    split
+    · exact hP_1_3_139_11
+    · exact hP_1_3_139_27
+    · exact hP_1_3_139_75
+    · exact hP_1_3_139_155
+    · exact hP_1_3_139_171
+    · exact noCoprimeDiff_empty_right
+  · unfold sbC_1_3_11
+    split
+    · exact hP_1_3_155_11
+    · exact hP_1_3_155_27
+    · exact absurd ⟨rfl, rfl⟩ hn5
+    · exact absurd ⟨rfl, rfl⟩ hn5
+    · exact hP_1_3_155_171
+    · exact noCoprimeDiff_empty_right
+  · unfold sbC_1_3_11
+    split
+    · exact hP_1_3_171_11
+    · exact absurd ⟨rfl, rfl⟩ hn3
+    · exact absurd ⟨rfl, rfl⟩ hn3
+    · exact hP_1_3_171_155
+    · exact absurd ⟨rfl, rfl⟩ hn3
+    · exact noCoprimeDiff_empty_right
+  · unfold sbC_1_3_11
+    split
+    · exact hP_1_3_187_11
+    · exact hP_1_3_187_27
+    · exact hP_1_3_187_75
+    · exact hP_1_3_187_155
+    · exact hP_1_3_187_171
+    · exact noCoprimeDiff_empty_right
+  · unfold sbC_1_3_11
+    split
+    · exact hP_1_3_203_11
+    · exact hP_1_3_203_27
+    · exact hP_1_3_203_75
+    · exact hP_1_3_203_155
+    · exact hP_1_3_203_171
+    · exact noCoprimeDiff_empty_right
+  · unfold sbC_1_3_11
+    split
+    · exact hP_1_3_219_11
+    · exact absurd ⟨rfl, rfl⟩ hn3
+    · exact absurd ⟨rfl, rfl⟩ hn3
+    · exact hP_1_3_219_155
+    · exact absurd ⟨rfl, rfl⟩ hn3
+    · exact noCoprimeDiff_empty_right
+  · unfold sbC_1_3_11
+    split
+    · exact hP_1_3_235_11
+    · exact hP_1_3_235_27
+    · exact absurd ⟨rfl, rfl⟩ hn5
+    · exact absurd ⟨rfl, rfl⟩ hn5
+    · exact hP_1_3_235_171
+    · exact noCoprimeDiff_empty_right
+  · exact noCoprimeDiff_empty_left
+end JSP000780.Finite

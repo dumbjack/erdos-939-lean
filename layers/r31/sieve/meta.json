@@ -1,0 +1,121 @@
+{
+  "M": 2000003,
+  "M2": 524287,
+  "M_C1": 262139,
+  "M_C2": 262139,
+  "TH": 400,
+  "HEX_CHUNK": 4096,
+  "oddB": 32792506922539074408,
+  "XMAX": 5726474213,
+  "RB": [
+    75673,
+    8001,
+    1789,
+    613
+  ],
+  "SQ_B": [
+    75673,
+    1789
+  ],
+  "c_sq": 30029,
+  "c_ns": 7189,
+  "c_ns14": 56,
+  "c_ns138": 69,
+  "o_sq": 60097,
+  "o_ns": 93827,
+  "u_sm1": 418,
+  "u_sm2": 497,
+  "e_case1": 1590,
+  "tot_ns_tuples": 131984,
+  "tot_shifts": 407851,
+  "empty_ra_pairs": 159,
+  "direct_pairs": 591,
+  "direct_ops": 92028,
+  "masked_pairs": 1212,
+  "masked_rows": 60233,
+  "masked_hits": 400421,
+  "true_noncoprime_hits": 549,
+  "case1_coprime_hits_skip5": 1,
+  "bad_tree_entries": 380,
+  "waves": [
+    {
+      "name": "W0_trees",
+      "tier": "light",
+      "count": 127
+    },
+    {
+      "name": "W1_disp_and_masks",
+      "tier": "light",
+      "count": 343
+    },
+    {
+      "name": "W1b_covns_core",
+      "tier": "light",
+      "count": 1
+    },
+    {
+      "name": "W2_cov_shifts_cases",
+      "tier": "light",
+      "count": 480
+    },
+    {
+      "name": "W2b_case1_chunks",
+      "tier": "light",
+      "count": 28
+    },
+    {
+      "name": "W2c_case1_wrap",
+      "tier": "light",
+      "count": 1
+    },
+    {
+      "name": "W3a_direct",
+      "tier": "light",
+      "count": 32
+    },
+    {
+      "name": "W3b_masked",
+      "tier": "heavy",
+      "count": 410
+    },
+    {
+      "name": "W4a_aok0_cov",
+      "tier": "light",
+      "count": 8
+    },
+    {
+      "name": "W4b_aok1",
+      "tier": "light",
+      "count": 3
+    },
+    {
+      "name": "W4c_aok2",
+      "tier": "light",
+      "count": 2
+    },
+    {
+      "name": "W5a_awrap",
+      "tier": "light",
+      "count": 10
+    },
+    {
+      "name": "W5b_sb",
+      "tier": "light",
+      "count": 34
+    },
+    {
+      "name": "W6_buckets",
+      "tier": "light",
+      "count": 18
+    },
+    {
+      "name": "W7_master",
+      "tier": "light",
+      "count": 1
+    }
+  ],
+  "total_generated_modules": 1498,
+  "gen_seconds": 60.44,
+  "case1_chunk_rows": 15,
+  "covns_square_witnesses": 7240
+}

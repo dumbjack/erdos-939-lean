@@ -1,0 +1,19 @@
+Pre-upload full 3,227-module audit (2026-12-16 CST, Lean 4.34.1 commit 5045d0056413266e57c625dcd7c365b10e377c52)
+Evaluated staged layers/r6..r31 source tree against existing prebuilt local .olean files plus 6 freshly smoke-compiled modules
+(FormalConjecturesForMathlib.Data.Nat.Full, FormalConjecturesForMathlib.Data.Nat.Prime.Finset, FinalAssembly,
+FourFullEffectiveBound, OddSieve, R31Closure; BUILD COMPLETE: 6 built in 27.6s, 0 errors, 0 leftover .tmp files).
+
+- Indexed modules: 3,227 | Transitive closure(R31Closure): 3,227 | Duplicates: 0
+- External direct imports: 82 (OAI: 63, Mathlib: 18, Lean: 1 from r6/src/Scan.lean)
+- SHA256SUMS.txt: Verified=3227, Bad=0
+- Forbidden-token scan (sorry, axiom, native_decide, implemented_by, extern, unsafe, admit, partial):
+    SCANNED_LEAN_FILES=3227 HITS=1
+    [r6] FormalConjecturesForMathlib.Data.Nat.Full:91 -> unsafe  (upstream dsimproc primeFactorsEq)
+- Missing oleans: 0
+- Kernel constant-kind & transitive axiom audit (lean --run, wall=171.0s):
+    LOADED_LOCAL_MODULES=3227/3227 LOCAL_CONSTANTS=26403 SUSPICIOUS_DECLS=2
+      - _private.FormalConjecturesForMathlib.Data.Nat.Full.0.Nat.primeFactorsEq.unsafe_1 (unsafe)
+      - _private.FormalConjecturesForMathlib.Data.Nat.Full.0.Nat.primeFactorsEq.unsafe_impl_2 (opaqueInfo)
+    TOTAL_AUDITED_PUB_THMS=116 BAD=0 (all strictly in [Classical.choice, Quot.sound, propext])
+    Checked key modules: FinalAssembly, FourFullEffectiveBound, HigherFullExclusion, R30Closure,
+      OddSieveCore, CovNsCore, OddSieve, SquareParityHelpers, OddCutoff, R31Closure.

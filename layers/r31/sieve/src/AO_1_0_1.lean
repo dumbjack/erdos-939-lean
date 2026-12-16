@@ -1,0 +1,10 @@
+import A2_1_0_1
+import OSqOrb1
+namespace JSP000780.Finite
+set_option autoImplicit false
+set_option maxRecDepth 200000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 5000000
+
+def aFast_1_0_160 (n : Nat) : Bool := aOraclePar 524287 aEm2_1_0_160 0 oSqOrb1 n
+end JSP000780.Finite
