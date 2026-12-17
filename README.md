@@ -1,7 +1,8 @@
 # `erdos-939-lean` — Lean 4 Formalization of Erdős Problem #939 (JSP-000780)
 
-> **Status: `LOCAL_COMPLETE` (private, pending independent audit).**
-> All four original JSP-000780 root targets are unconditionally closed by `JSP000780.R31Closure.jsp000780_all_four_targets` in `layers/r31/closure/src/R31Closure.lean`, built on Lean 4.34.1 and OpenAI's formalized Beal theorem (`openai/math`). This repository is currently **private** pending independent local auditing and verification (see Verification & Caveats below).
+**Public release · Full build and author audit passed.** The Colab run built all 3,227 local modules with Lean 4.34.1 and audited 116 public theorems, including the final theorem and all four projections. [Selected verification output](evidence/colab-verification.txt) records the results and the limits of the separate fresh replay.
+
+Hong Haomiao (@dumbjack) coordinated this AI-assisted Lean formalization. The mathematical exclusion appears in [OpenAI, Corollary 7.3](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/build/main.tex#L3014-L3018). The proof here combines upstream OpenAI results with local bounds and finite sieves. It rules out two coprime positive r-full summands with an r-full sum for every r ≥ 4. At r = 4 this refutes the universal question about r − 2 summands. It makes no classification claim for larger sets of summands.
 
 ## Main Theorem (`layers/r31/closure/src/R31Closure.lean`)
 
@@ -102,10 +103,11 @@ Pass `--strict` to also fail on the single known upstream `dsimproc` entry descr
   - `scripts/audit.py` verified all `3,227/3,227` SHA-256 digests (`0` bad), loaded `3,227/3,227` local modules (`26,403` constants), and ran transitive `Lean.collectAxioms` on `116` public theorems across 10 key modules (`BAD=0`; all strictly within `[Classical.choice, Quot.sound, propext]`).
   - **Single upstream `unsafe` token:** Across all `3,227` `.lean` files, the forbidden-token scan (`sorry`, `axiom`, `native_decide`, `implemented_by`, `extern`, `unsafe`, `admit`, `partial`) finds exactly **1** hit: `layers/r6/src/FormalConjecturesForMathlib/Data/Nat/Full.lean:91`, inside the verbatim upstream `formal-conjectures` `dsimproc primeFactorsEq` (`(unsafe n.primeFactors.val.unquot)`), producing the sole **2** flagged kernel entries out of `26,403` local constants (`_private.FormalConjecturesForMathlib.Data.Nat.Full.0.Nat.primeFactorsEq.unsafe_1` and `.unsafe_impl_2`). `dsimproc` is a metaprogramming definitional-equality procedure whose output is kernel-checked and outside theorem axiom dependencies; there are **0** hits and **0** suspicious constants across the remaining `3,226` files.
 - **Historical `r6` `leanchecker` timeout:** `evidence/r6_checker-status.json` records `exit: 124` (`TIMEOUT` at ~35s) for `Mask42` and `IntegratedAssembly`; treat those as unverified by `leanchecker --fresh`.
-- **Not yet run end-to-end:** Neither `leanchecker --fresh` nor a full from-scratch 3,227-module rebuild + fresh `openai/math` download has been executed on a blank machine prior to this upload (the `oai_deps/lakefile.toml` no-`OAI.lean` layout was verified on a standalone stub module). Local statement-equivalence auditing against the official Erdős #939 / JSP-000780 specification is still pending.
+- **Colab rebuild and self-audit (recorded 2026-12-17).** The run fetched the pinned OpenAI source and Mathlib cache, built 3,227 modules from source with zero skipped, and passed the default audit. The separate optional `leanchecker --fresh` cell recorded passes for `OddSieveCore`, `CovNsCore` and `OddSieve`. Seven further results, including `R31Closure`, were unavailable. No independent review is claimed.
+- **Statement correspondence.** [Targets](layers/r6/src/Targets.lean#L47-L71) defines both two-summand propositions. [TargetSourceAdapters](layers/r6/src/TargetSourceAdapters.lean#L70-L121) proves equivalence at r = 4 and derives the negation of the universal statement. Maintainer review is pending.
 
 ## Acknowledgments & Upstream Licenses
 
 - Built on `openai/math` (Apache-2.0) and `leanprover-community/mathlib4` (Apache-2.0).
 - `layers/r6/src/FormalConjecturesForMathlib/` contains verbatim files from The Formal Conjectures Authors (Copyright 2025, Apache-2.0).
-- Repository-level licensing for the original proof files will be finalized upon public release after independent audit.
+- Licensing of the original proof files remains pending.

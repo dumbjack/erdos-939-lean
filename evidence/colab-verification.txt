@@ -1,0 +1,29 @@
+JSP-000780 / Erdős 939 — author self-check, recorded 2026-12-17
+Selected output from a Colab run on an unpacked source archive.
+The archive passed its own SHA-256 manifest checks. The notebook did not
+record a Git SHA. The public source at 06272bd82e38b33566df95edb6f7f643f9ebfee3
+also passed all 3,227 checks against its checked-in manifest.
+Lean 4.34.1, JOBS=4 JOBS_HEAVY=2 ./reproduce.sh /content/work
+
+Detected 51.0 GiB RAM, 8 CPUs -> JOBS=4, JOBS_HEAVY=2
+HEAD is now at d8a83e95f Merge pull request #9 from openai/codex/update-12-14
+BUILD COMPLETE: 3227 built, 0 skipped in 18823.1s -> /content/work/build/obj
+  Indexed=6454, Closure(R31Closure)=3227, External=82, Duplicates=0
+  Verified=3227, Bad=0 []
+  SCANNED_LEAN_FILES=3227 HITS=1 (unexpected=0, known_upstream=1)
+    KNOWN-UPSTREAM [r6] FormalConjecturesForMathlib.Data.Nat.Full:91 -> unsafe (dsimproc primeFactorsEq)
+  LOADED_LOCAL_MODULES=3227/3227 LOCAL_CONSTANTS=26403 UNEXPECTED_SUSPICIOUS=0 KNOWN_UPSTREAM_SUSPICIOUS=2
+  OK  [R31Closure] JSP000780.R31Closure.erdos939_sums_four_eq_empty : [Classical.choice, Quot.sound, propext]
+  OK  [R31Closure] JSP000780.R31Closure.jsp000780_all_four_targets : [Classical.choice, Quot.sound, propext]
+  OK  [R31Closure] JSP000780.R31Closure.no_odd_four_full_sum_50_65 : [Classical.choice, Quot.sound, propext]
+  OK  [R31Closure] JSP000780.R31Closure.not_forall_erdos939_nonempty : [Classical.choice, Quot.sound, propext]
+  OK  [R31Closure] JSP000780.R31Closure.target_four_full : [Classical.choice, Quot.sound, propext]
+  OK  [R31Closure] JSP000780.R31Closure.target_higher_powerful : [Classical.choice, Quot.sound, propext]
+  TOTAL_AUDITED_PUB_THMS=116 BAD=0
+AUDIT PASS in 559.8s
+
+Separate optional replay (3 of 10 results recorded)
+leanchecker --fresh OddSieveCore: PASS (243.53s)
+leanchecker --fresh CovNsCore: PASS (239.75s)
+leanchecker --fresh OddSieve: PASS (17523.93s)
+No result recorded here for the other seven modules, including R31Closure.
