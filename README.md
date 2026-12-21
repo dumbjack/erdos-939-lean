@@ -2,7 +2,7 @@
 
 **Public release · Full build and author audit passed.** The Colab run built all 3,227 local modules with Lean 4.34.1 and audited 116 public theorems, including the final theorem and all four projections. [Selected verification output](evidence/colab-verification.txt) records the results and the limits of the separate fresh replay.
 
-**AI-generated Lean 4.36.0 formalization** (coordinated by Hong Haomiao, @dumbjack). The mathematical exclusion appears in [OpenAI, Corollary 7.3](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/build/main.tex#L3014-L3018). The proof here combines upstream OpenAI results with local bounds and finite sieves. It rules out two coprime positive r-full summands with an r-full sum for every r ≥ 4. At r = 4 this refutes the universal question about r − 2 summands. It makes no classification claim for larger sets of summands.
+**AI-generated Lean 4.36.0 formalization** (coordinated by 洪浩淼 (Hong Haomiao), @dumbjack). The mathematical exclusion appears in [OpenAI, Corollary 7.3](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/build/main.tex#L3014-L3018). The proof here combines upstream OpenAI results with local bounds and finite sieves. It rules out two coprime positive r-full summands with an r-full sum for every r ≥ 4. At r = 4 this refutes the universal question about r − 2 summands. It makes no classification claim for larger sets of summands.
 
 ## Main Theorem (`layers/r31/closure/src/R31Closure.lean`)
 

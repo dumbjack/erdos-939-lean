@@ -11,9 +11,9 @@ project:
     Beal's conjecture and primes of order three (Corollary 7.3) with local
     analytic reductions and pure-kernel finite sieves, using only the three
     standard Lean axioms.
-  authors: ["Hong Haomiao"]
+  authors: ["洪浩淼 (Hong Haomiao)"]
   license: "Apache-2.0"
-  responsible_maintainers: ["Hong Haomiao"]
+  responsible_maintainers: ["洪浩淼 (Hong Haomiao)"]
 
 classification:
   arxiv: ["math.NT", "math.LO"]
@@ -64,7 +64,7 @@ automation:
         hardware: "GCP Linux CPU (16 vCPU, 62 GiB RAM)"
       prompting_notes: "Formalize the r=4 obstruction and r ≥ 4 two-summand exclusion on top of the pinned OpenAI Beal height bound, migrate to Lean 4.36.0 with full module headers, and verify via Comparator."
   spend_usd: "not tracked"
-  notes: "Hong Haomiao (GitHub: dumbjack) coordinated the automation workflow and serves as project maintainer. AI agents generated the local analytic reductions, sieve certificates, and Lean 4.36.0 migration. Credit for upstream mathematical and Lean results belongs to OpenAI and the cited authors. Verification used automated Lean 4.36.0 builds and Comparator checks; no independent human mathematical review is claimed."
+  notes: "洪浩淼 (Hong Haomiao) (GitHub: dumbjack) coordinated the automation workflow and serves as project maintainer. AI agents generated the local analytic reductions, sieve certificates, and Lean 4.36.0 migration. Credit for upstream mathematical and Lean results belongs to OpenAI and the cited authors. Verification used automated Lean 4.36.0 builds and Comparator checks; no independent human mathematical review is claimed."
 
 fidelity:
   divergences: "Proves the negation of the universal Formal Conjectures statement ∀ r ≥ 4, (Erdos939Sums r).Nonempty via the r = 4 obstruction, plus the two-summand exclusion for all r ≥ 4. Does not claim a classification for r ≥ 5."
