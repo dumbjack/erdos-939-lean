@@ -1,8 +1,14 @@
 # `erdos-939-lean` — Lean 4 Formalization of Erdős Problem #939 (JSP-000780)
 
-**Public release · Full build and author audit passed.** The Colab run built all 3,227 local modules with Lean 4.34.1 and audited 116 public theorems, including the final theorem and all four projections. [Selected verification output](evidence/colab-verification.txt) records the results and the limits of the separate fresh replay.
+**Public release · Full build and automated audit passed.** The Colab run built all 3,227 local modules with Lean 4.34.1 and audited 116 public theorems, including the final theorem and all four projections. [Selected verification output](evidence/colab-verification.txt) records the results and the limits of the separate fresh replay.
 
-Hong Haomiao (@dumbjack) coordinated this AI-assisted Lean formalization. The mathematical exclusion appears in [OpenAI, Corollary 7.3](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/build/main.tex#L3014-L3018). The proof here combines upstream OpenAI results with local bounds and finite sieves. It rules out two coprime positive r-full summands with an r-full sum for every r ≥ 4. At r = 4 this refutes the universal question about r − 2 summands. It makes no classification claim for larger sets of summands.
+The mathematical exclusion appears in [OpenAI, Corollary 7.3](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/build/main.tex#L3014-L3018). The proof here combines upstream OpenAI results with local bounds and finite sieves. It rules out two coprime positive r-full summands with an r-full sum for every r ≥ 4. At r = 4 this refutes the universal question about r − 2 summands. It makes no classification claim for larger sets of summands.
+
+**Human-directed project · AI-generated Lean proofs**
+
+Hong Haomiao (洪浩淼, [@dumbjack](https://github.com/dumbjack)) selected the problem, defined the criteria for ranking research problems, and organized the multi-agent workflow. He maintains this repository and provided the computing resources and model budget.
+
+AI agents generated the local Lean proofs, combining results from OpenAI’s Lean library with additional bounds and finite sieves. The maintainer relies on the reported mechanical checks. He has not independently reviewed the mathematical argument and does not claim to understand the full proof.
 
 ## Main Theorem (`layers/r31/closure/src/R31Closure.lean`)
 
