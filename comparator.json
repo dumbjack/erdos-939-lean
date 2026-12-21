@@ -1,0 +1,20 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Erdos939Registry.no_four_full_coprime_sum",
+    "Erdos939Registry.no_higher_powerful_coprime_sum",
+    "Erdos939Registry.erdos939_sums_four_eq_empty",
+    "Erdos939Registry.not_forall_erdos939_nonempty"
+  ],
+  "definition_names": [
+    "Erdos939Registry.Full",
+    "Erdos939Registry.NatFull",
+    "Erdos939Registry.Erdos939Sums"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

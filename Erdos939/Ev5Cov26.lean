@@ -1,0 +1,11 @@
+module
+public import Erdos939.Ev5Trees
+
+@[expose] public section
+namespace JSP000780.Finite
+set_option maxRecDepth 200000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 5000000
+
+theorem ev5cov26 : allOddPow 144115188075855872 1 4 (allOddYZW 144115188075855872 1351 362 141 (oddCovered 192 32 35184372088832 4503599627370496 ev5O ev5C)) 256 5063 = true := by decide
+end JSP000780.Finite

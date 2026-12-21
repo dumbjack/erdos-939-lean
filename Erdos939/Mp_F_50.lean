@@ -1,0 +1,15 @@
+module
+public import Erdos939.AF_0_2_176
+public import Erdos939.AO_0_2_4
+public import Erdos939.BmC_0_0_145
+
+@[expose] public section
+namespace JSP000780.Finite
+set_option autoImplicit false
+set_option maxRecDepth 200000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 5000000
+
+def rM_0_1_209_145_0 : List (Nat × List Nat) := [(398778220049,[1576847]),(5300605223249,[]),(18248690477249,[]),(57224901287729,[]),(155273059182449,[]),(559215753692609,[]),(691956144175649,[389903,1948293]),(957466506337649,[]),(2183094602096849,[]),(5553348974386049,[]),(5838511919737409,[]),(9892501941529889,[]),(11389504742819489,[1241632]),(12192795175283249,[]),(12726753141020849,[425505]),(17419031429960369,[1560724]),(24052475979828449,[1141112]),(33306355716712529,[])]
+theorem hM_0_1_209_145_0 : allDiffCertsList 2000003 aEm_0_2_176 bmC_0_0_145 aFast_0_2_176 kC_0_0_145 rM_0_1_209_145_0 = true := by decide
+end JSP000780.Finite

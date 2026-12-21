@@ -1,0 +1,14 @@
+module
+public import Erdos939.A2_0_0_0
+public import Erdos939.OSqOrb2
+
+@[expose] public section
+namespace JSP000780.Finite
+set_option autoImplicit false
+set_option maxRecDepth 200000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 5000000
+
+def aFast_0_0_96 (n : Nat) : Bool := aOraclePar 524287 aEm2_0_0_96 0 oSqOrb2 n
+def aFast_0_0_144 (n : Nat) : Bool := aOraclePar 524287 aEm2_0_0_144 0 oSqOrb2 n
+end JSP000780.Finite

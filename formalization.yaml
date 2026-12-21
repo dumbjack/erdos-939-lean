@@ -1,0 +1,97 @@
+version: "v0.4"
+
+project:
+  name: "Erdős Problem #939: No Coprime Sums of Two r-Full Numbers (r ≥ 4)"
+  description: >-
+    Unconditional Lean 4.36.0 formalization refuting the universal existence
+    question in Erdős Problem #939 (JSP-000780). Proves that no two coprime
+    positive 4-full natural numbers sum to a 4-full natural number, extends the
+    two-summand exclusion to all r ≥ 4, proves Erdos939Sums 4 = ∅, and refutes
+    ∀ r ≥ 4, (Erdos939Sums r).Nonempty. Combines OpenAI's height bound from
+    Beal's conjecture and primes of order three (Corollary 7.3) with local
+    analytic reductions and pure-kernel finite sieves, using only the three
+    standard Lean axioms.
+  authors: ["Hong Haomiao"]
+  license: "Apache-2.0"
+  responsible_maintainers: ["Hong Haomiao"]
+
+classification:
+  arxiv: ["math.NT", "math.LO"]
+  msc2020: ["11D41", "11N25", "03B35"]
+
+sources:
+  - title: "Beal's conjecture and primes of order three"
+    authors: ["OpenAI"]
+    id: "https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf"
+    type: "paper"
+    location: "https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf"
+    relationship: adapts
+    note: "Corollary 7.3 proves the mathematical exclusion of primitive 4-full triples. This formalization uses the upstream OpenAI Lean height bound (c < 2^74) and closes the finite range via local analytic reductions and pure-kernel sieves."
+    author_endorsement: not-contacted
+  - title: "Erdős Problem #939"
+    location: "https://www.erdosproblems.com/939"
+    type: "web post"
+    relationship: background
+    note: "Original Erdős problem statement asking whether for every r ≥ 4 there exist r - 2 coprime r-full numbers whose sum is r-full."
+
+related_formalizations:
+  - id: "https://github.com/openai/math/tree/d8a83e95f2784780115951f4e26343f0de305676/lean/OAI/NumberTheory/Beal"
+    relationship: builds-on
+    note: "Upstream Beal height/spectral formalization credited to OpenAI and contributors (Apache-2.0); no authorship of that upstream work is claimed. The 923-module transitive dependency closure is vendored at commit d8a83e95f2784780115951f4e26343f0de305676 and minimally patched for Lean 4.36.0 compatibility (see UPSTREAM_PORT_CHANGES.md)."
+  - id: "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/939.lean"
+    relationship: adapts
+    note: "Reference Formal Conjectures statement of Erdős Problem #939; Challenge.lean and Solution.lean mirror its Erdos939Sums definition directly using Mathlib vocabulary."
+
+status:
+  scope: >-
+    Unconditionally rules out two coprime positive r-full summands with an
+    r-full sum for every r ≥ 4, proves Erdos939Sums 4 = ∅, and refutes the
+    universal statement ∀ r ≥ 4, (Erdos939Sums r).Nonempty. Makes no existence
+    or classification claim for r ≥ 5 (sets of r - 2 ≥ 3 summands).
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+
+automation:
+  methods:
+    - method: agent
+      models: ["AI-generated Lean 4 formalization (Gemini / Codex)"]
+      framework: "AI-generated Lean 4 proof development and Lean 4.36.0 migration"
+      tool_setup: "AI-generated analytic reduction, pure-kernel sieve generation, Lean 4.36.0 module-system migration, Comparator check, and axiom audit."
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "not tracked"
+        hardware: "GCP Linux CPU (16 vCPU, 62 GiB RAM)"
+      prompting_notes: "Formalize the r=4 obstruction and r ≥ 4 two-summand exclusion on top of the pinned OpenAI Beal height bound, migrate to Lean 4.36.0 with full module headers, and verify via Comparator."
+  spend_usd: "not tracked"
+  notes: "Hong Haomiao (GitHub: dumbjack) coordinated the automation workflow and serves as project maintainer. AI agents generated the local analytic reductions, sieve certificates, and Lean 4.36.0 migration. Credit for upstream mathematical and Lean results belongs to OpenAI and the cited authors. Verification used automated Lean 4.36.0 builds and Comparator checks; no independent human mathematical review is claimed."
+
+fidelity:
+  divergences: "Proves the negation of the universal Formal Conjectures statement ∀ r ≥ 4, (Erdos939Sums r).Nonempty via the r = 4 obstruction, plus the two-summand exclusion for all r ≥ 4. Does not claim a classification for r ≥ 5."
+
+review:
+  status: "Lean 4.36.0 migration complete; full build and Comparator verification in progress"
+  reviewers: []
+  notes: "Migrated from the verified Lean 4.34.1 release (3,227 local modules + 923 vendored OAI modules) to Lean 4.36.0 with module headers on every Lean source file and zero unsafe tokens. The deliberate Challenge.lean sorry holes are excluded from the Solution sorry count."
+
+alignment:
+  namespace: Erdos939Registry
+  statements:
+    - source: "Erdős Problem #939 / JSP-000780 (r = 4 two-summand obstruction)"
+      lean: "Erdos939Registry.no_four_full_coprime_sum"
+      module: "Solution"
+      status: "complete"
+    - source: "JSP-000780 (r ≥ 4 higher-powerful two-summand exclusion)"
+      lean: "Erdos939Registry.no_higher_powerful_coprime_sum"
+      module: "Solution"
+      status: "complete"
+    - source: "Formal Conjectures Erdos939.Erdos939Sums 4 = ∅"
+      lean: "Erdos939Registry.erdos939_sums_four_eq_empty"
+      module: "Solution"
+      status: "complete"
+    - source: "Formal Conjectures negation of Erdos939.erdos_939"
+      lean: "Erdos939Registry.not_forall_erdos939_nonempty"
+      module: "Solution"
+      status: "complete"
+
+acknowledgements: "Paul Erdős, OpenAI math contributors, Formal Conjectures authors, Lean and Mathlib contributors."

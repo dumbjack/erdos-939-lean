@@ -1,0 +1,23 @@
+module
+public import Erdos939.Mixed445C48
+public import Erdos939.Mixed445DB23
+public import Erdos939.Mixed445MEvRev0
+public import Erdos939.Mixed445MEvRev1
+public import Erdos939.Mixed445MEvRev2
+
+@[expose] public section
+namespace JSP000780.Finite
+set_option maxRecDepth 200000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 5000000
+
+def mx445rC_23_7 : List (Nat × List Nat) := [(1267565294734375, []),(1316172729617767, []),(1346883631077031, []),(1357270227241543, []),(1363874355673207, []),(1396336521484375, []),(1692662195786551, []),(1789940649848551, []),(2091304056309799, []),(2152981471860247, [])]
+theorem mx445C_23_7 : revDiffPairsOK m50evRev2 d51O23.values mx445C7 :=
+  revDiffPairsOK_of_certs (by decide) d51bucket23 mx445rC_23_7 (by decide) (by decide)
+def mx445rC_23_23 : List (Nat × List Nat) := [(1164912556234151, []),(1330009940234375, []),(1379687283212183, []),(1462538217461399, []),(1571372802734375, []),(1745843240234375, []),(1818107591574407, []),(1993106440285079, []),(2239697333984375, [])]
+theorem mx445C_23_23 : revDiffPairsOK m50evRev0 d51O23.values mx445C23 :=
+  revDiffPairsOK_of_certs (by decide) d51bucket23 mx445rC_23_23 (by decide) (by decide)
+def mx445rC_23_39 : List (Nat × List Nat) := [(1256052499734375, []),(1258152857750007, []),(1269194182734375, []),(1346559308399223, []),(1377292538629863, [292692,593964]),(1395932958984375, [457750]),(1419505279080903, []),(1438539049841751, []),(1465008977334375, []),(1574238740934375, []),(1579254268912551, []),(1587836012484375, []),(1624592350640439, [196151]),(1668548583984375, []),(1737090461872647, []),(1758161874553623, []),(1809463840379127, []),(1861832773450647, []),(1868544137608839, [292692]),(1877541540499431, []),(1930541779884375, []),(1946956721484375, []),(1948348491834375, []),(1950882675113943, []),(2047554262154439, []),(2063780490234375, []),(2110650633984375, [84953]),(2177792828832231, []),(2183362916484375, [])]
+theorem mx445C_23_39 : revDiffPairsOK m50evRev1 d51O23.values mx445C39 :=
+  revDiffPairsOK_of_certs (by decide) d51bucket23 mx445rC_23_39 (by decide) (by decide)
+end JSP000780.Finite

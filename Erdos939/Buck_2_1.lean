@@ -1,0 +1,88 @@
+module
+public import Erdos939.ADefs
+public import Erdos939.BSplit_32
+public import Erdos939.BSplit_33
+public import Erdos939.BSplit_34
+public import Erdos939.BSplit_35
+public import Erdos939.BSplit_36
+public import Erdos939.BSplit_37
+public import Erdos939.BSplit_38
+public import Erdos939.BSplit_39
+public import Erdos939.BSplit_40
+public import Erdos939.BSplit_41
+public import Erdos939.CSqBand
+public import Erdos939.ONsAll
+public import Erdos939.SB_2_1_1
+
+@[expose] public section
+namespace JSP000780.Finite
+set_option autoImplicit false
+set_option maxRecDepth 200000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 5000000
+
+theorem hBuck_2_1 {a b c : Nat} (ha0 : 0 < a) (he : a + b = c) (hg : a.gcd b = 1)
+    (ha16 : a % 16 = 0) (hbo : b % 2 = 1) (hco : c % 2 = 1)
+    (hblo : 461168601842738791 ≤ b) (hbhi : b < 32792506922539074408) (hA : IsABand 2 2 (a % 240) a)
+    (hb : (oNsAll (b % 240)).has b = true) (hc : (cSqBand 2 (c % 240)).has c = true) : False := by
+  have h16eq : b % 16 = c % 16 := by omega
+  have hr16 : b % 16 = 1 ∨ b % 16 = 3 ∨ b % 16 = 5 ∨ b % 16 = 7 ∨ b % 16 = 9 ∨ b % 16 = 11 ∨ b % 16 = 13 ∨ b % 16 = 15 := by omega
+  rcases hr16 with hr | hr | hr | hr | hr | hr | hr | hr
+  · have hcr : c % 16 = 1 := by omega
+    refine hSB_2_1_1 ha0 he hg ha16 hr hcr hA ?_ ?_
+    · have hbm : b % 240 = 1 ∨ b % 240 = 17 ∨ b % 240 = 33 ∨ b % 240 = 49 ∨ b % 240 = 65 ∨ b % 240 = 81 ∨ b % 240 = 97 ∨ b % 240 = 113 ∨ b % 240 = 129 ∨ b % 240 = 145 ∨ b % 240 = 161 ∨ b % 240 = 177 ∨ b % 240 = 193 ∨ b % 240 = 209 ∨ b % 240 = 225 := by omega
+      rcases hbm with h | h | h | h | h | h | h | h | h | h | h | h | h | h | h
+      · rw [h] at hb ⊢; exact bandSplitOK_sound hBS_1_2_1 (SearchTree.has_sound _ b hb) hblo hbhi
+      · rw [h] at hb ⊢; exact bandSplitOK_sound hBS_1_2_17 (SearchTree.has_sound _ b hb) hblo hbhi
+      · rw [h] at hb ⊢; exact bandSplitOK_sound hBS_1_2_33 (SearchTree.has_sound _ b hb) hblo hbhi
+      · rw [h] at hb ⊢; exact bandSplitOK_sound hBS_1_2_49 (SearchTree.has_sound _ b hb) hblo hbhi
+      · rw [h] at hb ⊢; exact bandSplitOK_sound hBS_1_2_65 (SearchTree.has_sound _ b hb) hblo hbhi
+      · rw [h] at hb ⊢; exact bandSplitOK_sound hBS_1_2_81 (SearchTree.has_sound _ b hb) hblo hbhi
+      · rw [h] at hb ⊢; exact bandSplitOK_sound hBS_1_2_97 (SearchTree.has_sound _ b hb) hblo hbhi
+      · rw [h] at hb ⊢; exact bandSplitOK_sound hBS_1_2_113 (SearchTree.has_sound _ b hb) hblo hbhi
+      · rw [h] at hb ⊢; exact bandSplitOK_sound hBS_1_2_129 (SearchTree.has_sound _ b hb) hblo hbhi
+      · rw [h] at hb ⊢; exact bandSplitOK_sound hBS_1_2_145 (SearchTree.has_sound _ b hb) hblo hbhi
+      · rw [h] at hb ⊢; exact bandSplitOK_sound hBS_1_2_161 (SearchTree.has_sound _ b hb) hblo hbhi
+      · rw [h] at hb ⊢; exact bandSplitOK_sound hBS_1_2_177 (SearchTree.has_sound _ b hb) hblo hbhi
+      · rw [h] at hb ⊢; exact bandSplitOK_sound hBS_1_2_193 (SearchTree.has_sound _ b hb) hblo hbhi
+      · rw [h] at hb ⊢; exact bandSplitOK_sound hBS_1_2_209 (SearchTree.has_sound _ b hb) hblo hbhi
+      · rw [h] at hb ⊢; exact bandSplitOK_sound hBS_1_2_225 (SearchTree.has_sound _ b hb) hblo hbhi
+    · have hcm : c % 240 = 1 ∨ c % 240 = 17 ∨ c % 240 = 33 ∨ c % 240 = 49 ∨ c % 240 = 65 ∨ c % 240 = 81 ∨ c % 240 = 97 ∨ c % 240 = 113 ∨ c % 240 = 129 ∨ c % 240 = 145 ∨ c % 240 = 161 ∨ c % 240 = 177 ∨ c % 240 = 193 ∨ c % 240 = 209 ∨ c % 240 = 225 := by omega
+      rcases hcm with h | h | h | h | h | h | h | h | h | h | h | h | h | h | h
+      · rw [h] at hc ⊢; exact SearchTree.has_sound _ c hc
+      · rw [h] at hc; exact False.elim (Bool.false_ne_true hc)
+      · rw [h] at hc; exact False.elim (Bool.false_ne_true hc)
+      · rw [h] at hc; exact False.elim (Bool.false_ne_true hc)
+      · rw [h] at hc; exact False.elim (Bool.false_ne_true hc)
+      · rw [h] at hc ⊢; exact SearchTree.has_sound _ c hc
+      · rw [h] at hc; exact False.elim (Bool.false_ne_true hc)
+      · rw [h] at hc; exact False.elim (Bool.false_ne_true hc)
+      · rw [h] at hc; exact False.elim (Bool.false_ne_true hc)
+      · rw [h] at hc ⊢; exact SearchTree.has_sound _ c hc
+      · rw [h] at hc; exact False.elim (Bool.false_ne_true hc)
+      · rw [h] at hc; exact False.elim (Bool.false_ne_true hc)
+      · rw [h] at hc; exact False.elim (Bool.false_ne_true hc)
+      · rw [h] at hc; exact False.elim (Bool.false_ne_true hc)
+      · rw [h] at hc ⊢; exact SearchTree.has_sound _ c hc
+  · have hcr : c % 16 = 3 := by omega
+    have hcm : c % 240 = 3 ∨ c % 240 = 19 ∨ c % 240 = 35 ∨ c % 240 = 51 ∨ c % 240 = 67 ∨ c % 240 = 83 ∨ c % 240 = 99 ∨ c % 240 = 115 ∨ c % 240 = 131 ∨ c % 240 = 147 ∨ c % 240 = 163 ∨ c % 240 = 179 ∨ c % 240 = 195 ∨ c % 240 = 211 ∨ c % 240 = 227 := by omega
+    rcases hcm with h | h | h | h | h | h | h | h | h | h | h | h | h | h | h <;> (rw [h] at hc; exact False.elim (Bool.false_ne_true hc))
+  · have hcr : c % 16 = 5 := by omega
+    have hcm : c % 240 = 5 ∨ c % 240 = 21 ∨ c % 240 = 37 ∨ c % 240 = 53 ∨ c % 240 = 69 ∨ c % 240 = 85 ∨ c % 240 = 101 ∨ c % 240 = 117 ∨ c % 240 = 133 ∨ c % 240 = 149 ∨ c % 240 = 165 ∨ c % 240 = 181 ∨ c % 240 = 197 ∨ c % 240 = 213 ∨ c % 240 = 229 := by omega
+    rcases hcm with h | h | h | h | h | h | h | h | h | h | h | h | h | h | h <;> (rw [h] at hc; exact False.elim (Bool.false_ne_true hc))
+  · have hcr : c % 16 = 7 := by omega
+    have hcm : c % 240 = 7 ∨ c % 240 = 23 ∨ c % 240 = 39 ∨ c % 240 = 55 ∨ c % 240 = 71 ∨ c % 240 = 87 ∨ c % 240 = 103 ∨ c % 240 = 119 ∨ c % 240 = 135 ∨ c % 240 = 151 ∨ c % 240 = 167 ∨ c % 240 = 183 ∨ c % 240 = 199 ∨ c % 240 = 215 ∨ c % 240 = 231 := by omega
+    rcases hcm with h | h | h | h | h | h | h | h | h | h | h | h | h | h | h <;> (rw [h] at hc; exact False.elim (Bool.false_ne_true hc))
+  · have hcr : c % 16 = 9 := by omega
+    have hcm : c % 240 = 9 ∨ c % 240 = 25 ∨ c % 240 = 41 ∨ c % 240 = 57 ∨ c % 240 = 73 ∨ c % 240 = 89 ∨ c % 240 = 105 ∨ c % 240 = 121 ∨ c % 240 = 137 ∨ c % 240 = 153 ∨ c % 240 = 169 ∨ c % 240 = 185 ∨ c % 240 = 201 ∨ c % 240 = 217 ∨ c % 240 = 233 := by omega
+    rcases hcm with h | h | h | h | h | h | h | h | h | h | h | h | h | h | h <;> (rw [h] at hc; exact False.elim (Bool.false_ne_true hc))
+  · have hcr : c % 16 = 11 := by omega
+    have hcm : c % 240 = 11 ∨ c % 240 = 27 ∨ c % 240 = 43 ∨ c % 240 = 59 ∨ c % 240 = 75 ∨ c % 240 = 91 ∨ c % 240 = 107 ∨ c % 240 = 123 ∨ c % 240 = 139 ∨ c % 240 = 155 ∨ c % 240 = 171 ∨ c % 240 = 187 ∨ c % 240 = 203 ∨ c % 240 = 219 ∨ c % 240 = 235 := by omega
+    rcases hcm with h | h | h | h | h | h | h | h | h | h | h | h | h | h | h <;> (rw [h] at hc; exact False.elim (Bool.false_ne_true hc))
+  · have hcr : c % 16 = 13 := by omega
+    have hcm : c % 240 = 13 ∨ c % 240 = 29 ∨ c % 240 = 45 ∨ c % 240 = 61 ∨ c % 240 = 77 ∨ c % 240 = 93 ∨ c % 240 = 109 ∨ c % 240 = 125 ∨ c % 240 = 141 ∨ c % 240 = 157 ∨ c % 240 = 173 ∨ c % 240 = 189 ∨ c % 240 = 205 ∨ c % 240 = 221 ∨ c % 240 = 237 := by omega
+    rcases hcm with h | h | h | h | h | h | h | h | h | h | h | h | h | h | h <;> (rw [h] at hc; exact False.elim (Bool.false_ne_true hc))
+  · have hcr : c % 16 = 15 := by omega
+    have hcm : c % 240 = 15 ∨ c % 240 = 31 ∨ c % 240 = 47 ∨ c % 240 = 63 ∨ c % 240 = 79 ∨ c % 240 = 95 ∨ c % 240 = 111 ∨ c % 240 = 127 ∨ c % 240 = 143 ∨ c % 240 = 159 ∨ c % 240 = 175 ∨ c % 240 = 191 ∨ c % 240 = 207 ∨ c % 240 = 223 ∨ c % 240 = 239 := by omega
+    rcases hcm with h | h | h | h | h | h | h | h | h | h | h | h | h | h | h <;> (rw [h] at hc; exact False.elim (Bool.false_ne_true hc))
+end JSP000780.Finite

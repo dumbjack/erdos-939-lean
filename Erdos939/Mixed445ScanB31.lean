@@ -1,0 +1,23 @@
+module
+public import Erdos939.Mixed445C48
+public import Erdos939.Mask50B31
+public import Erdos939.Mixed445DEvRev0
+public import Erdos939.Mixed445DEvRev1
+public import Erdos939.Mixed445DEvRev2
+
+@[expose] public section
+namespace JSP000780.Finite
+set_option maxRecDepth 200000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 5000000
+
+def mx445rB_31_15 : List (Nat × List Nat) := [(1152949144675887, []),(1232391075563871, [205395]),(1313040290206527, []),(1409117972634351, []),(1445515106067567, []),(1484686783209375, []),(1628216203359375, []),(1628686918659375, []),(1635273929740959, [780931]),(1667772751700511, [778614]),(1754488123141599, []),(1793898967197519, []),(1813780566902367, [578243]),(1832849237109375, []),(1878555250428831, [370375]),(1946195068359375, []),(1982454068893599, [158721]),(2036351555409375, []),(2120945326439679, []),(2144234479359375, [162719]),(2164483503590607, []),(2199457565859375, [])]
+theorem mx445B_31_15 : revDiffPairsOK d51evRev2 m50O31.values mx445C15 :=
+  revDiffPairsOK_of_certs (by decide) m50bucket31 mx445rB_31_15 (by decide) (by decide)
+def mx445rB_31_31 : List (Nat × List Nat) := [(1201975155859375, []),(1210814847429199, [760570]),(1226605089859375, [780931]),(1480272585859375, [115923]),(1513890787609375, [655778]),(1517566463014207, []),(1520334029114383, []),(1707263598913999, [1959,63166]),(1883559343459375, [301764]),(1898470992842767, [688310]),(2112986024047087, [])]
+theorem mx445B_31_31 : revDiffPairsOK d51evRev0 m50O31.values mx445C31 :=
+  revDiffPairsOK_of_certs (by decide) m50bucket31 mx445rB_31_31 (by decide) (by decide)
+def mx445rB_31_47 : List (Nat × List Nat) := [(1222791080775407, []),(1306960006409375, []),(1322128325698607, []),(1351317547875647, []),(1632591617145743, []),(1707865228521023, []),(2020117440730751, []),(2029562275109375, [])]
+theorem mx445B_31_47 : revDiffPairsOK d51evRev1 m50O31.values mx445C47 :=
+  revDiffPairsOK_of_certs (by decide) m50bucket31 mx445rB_31_47 (by decide) (by decide)
+end JSP000780.Finite
