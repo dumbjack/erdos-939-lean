@@ -70,7 +70,7 @@ fidelity:
   divergences: "Proves the negation of the universal Formal Conjectures statement ∀ r ≥ 4, (Erdos939Sums r).Nonempty via the r = 4 obstruction, plus the two-summand exclusion for all r ≥ 4. Does not claim a classification for r ≥ 5."
 
 review:
-  status: "Lean 4.36.0 migration complete; full build and Comparator verification in progress"
+  status: "Machine-checked; no independent human mathematical review claimed"
   reviewers: []
   notes: "Migrated from the verified Lean 4.34.1 release (3,227 local modules + 923 vendored OAI modules) to Lean 4.36.0 with module headers on every Lean source file and zero unsafe tokens. The deliberate Challenge.lean sorry holes are excluded from the Solution sorry count."
 
